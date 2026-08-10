@@ -69,9 +69,7 @@ Contains the corresponding full synthetic scene data, including:
 * Trajectories
 * Scene metadata
 
-Download:
-
-[Synthetic Scene Archive (aria_synt_dataset.tar)](https://cgmdata.ece.technion.ac.il/public/data/amir/aria_synt_dataset.tar?utm_source=chatgpt.com)
+Download from the Aria website.
 
 ---
 ## Downloading the Original Aria Data
