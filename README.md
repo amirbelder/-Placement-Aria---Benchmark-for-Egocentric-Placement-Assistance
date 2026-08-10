@@ -1,6 +1,7 @@
 # Placement-Aria: A Benchmark for Egocentric Placement Assistance
 
 Official repository for **Placement-Aria**, a benchmark for virtual object placement and placement assistance in egocentric environments.
+Presented in ICRA 2026.
 
 The benchmark contains both **manually annotated scenes** and **automatically annotated scenes**, together with placement annotations for multiple placement tasks.
 
@@ -124,7 +125,7 @@ AEO consists of 25 real-world egocentric sequences captured using Project Aria g
 If you use Placement-Aria in your research, please cite the corresponding paper:
 
 **Placement-Aria: A Benchmark for Egocentric Placement Assistance**
-
+```bibtex
 @misc{belder2026assistantplacementariabenchmark,
       title={Assistant Placement Aria: A Benchmark for Egocentric Placement Assistance}, 
       author={Amir Belder and Gonçalo Dias Pais and Refael Vivanti and Omri Carmi and Daniel DeTone and Oren Shrout and Ido Gattegno and Ayellet Tal},
@@ -134,3 +135,4 @@ If you use Placement-Aria in your research, please cite the corresponding paper:
       primaryClass={cs.RO},
       url={https://arxiv.org/abs/2608.00652}, 
 }
+```
