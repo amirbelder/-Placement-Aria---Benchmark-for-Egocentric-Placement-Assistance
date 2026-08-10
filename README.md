@@ -125,4 +125,12 @@ If you use Placement-Aria in your research, please cite the corresponding paper:
 
 **Placement-Aria: A Benchmark for Egocentric Placement Assistance**
 
-Citation information will be added upon publication.
+@misc{belder2026assistantplacementariabenchmark,
+      title={Assistant Placement Aria: A Benchmark for Egocentric Placement Assistance}, 
+      author={Amir Belder and Gonçalo Dias Pais and Refael Vivanti and Omri Carmi and Daniel DeTone and Oren Shrout and Ido Gattegno and Ayellet Tal},
+      year={2026},
+      eprint={2608.00652},
+      archivePrefix={arXiv},
+      primaryClass={cs.RO},
+      url={https://arxiv.org/abs/2608.00652}, 
+}
